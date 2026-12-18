@@ -76,4 +76,44 @@ python main.py
 
 1. Enter the target website URL.
 2. Select the number of pages to scrape.
-3. Start the
+3. Start the scraping process.
+4. Playwright loads the dynamic webpage and extracts the required information.
+5. Pandas cleans and processes the extracted records.
+6. The cleaned data is stored in SQLite.
+7. Preview the collected data and export it to CSV.
+
+## Database
+
+The application automatically creates an SQLite database at:
+
+```text
+database/quotes.db
+```
+
+The database stores:
+- Quote
+- Author
+- Tags
+
+## Sample Website
+
+The project uses the following practice website for demonstration:
+
+[Quotes to Scrape – JavaScript Version](https://quotes.toscrape.com/js/)
+
+## Future Improvements
+
+- Support for multiple websites and configurable selectors.
+- Additional filtering and search options.
+- More data visualization features.
+- Scheduling automated scraping jobs.
+
+## Author
+
+**Sisir Sarma Turlapati**
+
+B.Tech – Computer Science and Engineering
+
+## Disclaimer
+
+This project is intended for educational purposes. Always respect website terms of service, robots.txt policies, and applicable data protection rules when scraping websites.
